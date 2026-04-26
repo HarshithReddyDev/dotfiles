@@ -1,0 +1,16 @@
+# cache
+*.log
+__pycache__/
+*.pyc
+
+# system junk
+.cache/
+.local/
+
+# secrets
+*.key
+*.pem
+.env
+
+# temp
+*.tmp
